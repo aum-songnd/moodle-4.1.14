@@ -17,7 +17,7 @@
 /**
  * Plugin version and other meta-data are defined here.
  *
- * @package     local_th_tnuapi
+ * @package     local_th_bundleassign_api
  * @copyright   2020 phamleminh1812@gmail.com
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
@@ -25,8 +25,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_th_bundleassign_api';
-$plugin->release = '1.98.8';
-$plugin->version = 2026032600; // YYYYMMDDXX (year, month, day, 24-hr time)
+$plugin->release = '1.99.0';
+$plugin->version = 2026112601; // YYYYMMDDXX (year, month, day, 24-hr time)
 $plugin->dependencies = array(
 	'local_thlib' => '2021100000',
 );
