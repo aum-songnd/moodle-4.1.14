@@ -295,7 +295,17 @@
 
     public function footer() {
         global $CFG, $DB, $USER;
-        $output = $this->container_end_all(true);
+        $output = '';
+        $pluginswithfunction = get_plugins_with_function('before_footer', 'lib.php');
+        foreach ($pluginswithfunction as $plugins) {
+            foreach ($plugins as $function) {
+                $extrafooter = $function();
+                if (is_string($extrafooter)) {
+                    $output .= $extrafooter;
+                }
+            }
+        }
+        $output .= $this->container_end_all(true);
         $footer = $this->opencontainers->pop('header/footer');
 
         if (debugging() and $DB and $DB->is_transaction_started()) {
